@@ -1,0 +1,26 @@
+{
+  "model_name": "efficientnet_b0",
+  "model_description": "EfficientNet-B0 — efficient scaling",
+  "timestamp": "2026-05-25T17:35:11.445681",
+  "metrics": {
+    "mae": 0.17136764406357835,
+    "rmse": 0.23013762486726874,
+    "r2": 0.9986123401130256
+  },
+  "epochs_trained": 23,
+  "best_epoch": 23,
+  "checkpoint_path": "saved_models/efficientnet_b0/best_model.pth",
+  "hyperparameters": {
+    "learning_rate": 0.0005,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "num_epochs": 25,
+    "image_size": 224,
+    "early_stopping_patience": 7,
+    "lr_scheduler_patience": 3,
+    "lr_scheduler_factor": 0.5,
+    "pretrained": true,
+    "val_split": 0.2
+  },
+  "device": "cuda"
+}

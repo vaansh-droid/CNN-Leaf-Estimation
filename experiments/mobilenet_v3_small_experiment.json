@@ -1,0 +1,26 @@
+{
+  "model_name": "mobilenet_v3_small",
+  "model_description": "MobileNet-V3-Small — mobile-friendly",
+  "timestamp": "2026-05-25T18:39:51.979235",
+  "metrics": {
+    "mae": 0.24904162771749816,
+    "rmse": 0.3490477396540008,
+    "r2": 0.9968078929968711
+  },
+  "epochs_trained": 24,
+  "best_epoch": 24,
+  "checkpoint_path": "saved_models/mobilenet_v3_small/best_model.pth",
+  "hyperparameters": {
+    "learning_rate": 0.0005,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "num_epochs": 25,
+    "image_size": 224,
+    "early_stopping_patience": 7,
+    "lr_scheduler_patience": 3,
+    "lr_scheduler_factor": 0.5,
+    "pretrained": true,
+    "val_split": 0.2
+  },
+  "device": "cuda"
+}

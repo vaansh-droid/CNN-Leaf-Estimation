@@ -1,0 +1,26 @@
+{
+  "model_name": "resnet50",
+  "model_description": "ResNet-50 — deeper, higher capacity",
+  "timestamp": "2026-05-25T16:39:55.113915",
+  "metrics": {
+    "mae": 0.22403598731796212,
+    "rmse": 0.4635554039610315,
+    "r2": 0.9943699652216877
+  },
+  "epochs_trained": 25,
+  "best_epoch": 25,
+  "checkpoint_path": "saved_models/resnet50/best_model.pth",
+  "hyperparameters": {
+    "learning_rate": 0.0005,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "num_epochs": 25,
+    "image_size": 224,
+    "early_stopping_patience": 7,
+    "lr_scheduler_patience": 3,
+    "lr_scheduler_factor": 0.5,
+    "pretrained": true,
+    "val_split": 0.2
+  },
+  "device": "cuda"
+}

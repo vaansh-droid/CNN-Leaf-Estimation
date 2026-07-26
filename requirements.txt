@@ -1,0 +1,27 @@
+# =============================================================
+# Leaf Estimation Project — Python Dependencies
+# =============================================================
+# Install with:  pip install -r requirements.txt
+#
+# Tested on Python 3.9+.
+# On Google Colab, most of these are already installed.
+# =============================================================
+
+# PyTorch — core deep learning framework
+torch>=2.0.0
+torchvision>=0.15.0     # 0.15+ required for ConvNeXt pretrained weights
+
+# Image processing
+Pillow>=9.0.0
+
+# Data and utilities
+pandas>=1.5.0
+numpy>=1.21.0
+tqdm>=4.60.0
+
+# Metrics
+scikit-learn>=1.0.0
+
+# Visualisation
+matplotlib>=3.5.0
+seaborn>=0.12.0
